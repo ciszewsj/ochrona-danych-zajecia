@@ -17,4 +17,14 @@ Materiały dla studentów do laboratoriów z ochrony danych.
 - Pliki wejściowe: [wiadomosc.txt](zajecia/03-szyfrowanie-blokowe/pliki-dla-studentow/wiadomosc.txt), [slaby_ecb.bin](zajecia/03-szyfrowanie-blokowe/pliki-dla-studentow/slaby_ecb.bin).
 - Trzy zadania; cały kod piszesz samodzielnie w dowolnym języku z użyciem biblioteki kryptograficznej. Kod umieszczasz na GitHubie. Oddajesz tylko jeden raport TXT, PDF albo MD do jednej strony, z linkiem do repozytorium i commitem.
 
+## Laboratorium 4 - Funkcje skrótu
+
+- [A - przygotowanie do zajęć](zajecia/04-funkcje-skrotu/A-przygotowanie.txt)
+- [B - polecenia (PDF)](zajecia/04-funkcje-skrotu/B-polecenia.pdf) · [wersja Markdown](zajecia/04-funkcje-skrotu/B-polecenia.md)
+- [Prezentacja (PDF)](zajecia/04-funkcje-skrotu/Ochrona_danych_Lab_4_Funkcje_skrotu.pdf)
+- Pliki wejściowe: [katalog pliki-dla-studentow](zajecia/04-funkcje-skrotu/pliki-dla-studentow/) - SHA256SUMS.txt z katalogiem dokumenty/, hasla.txt, oryginal.txt, zmieniony.txt.
+- Zakres na 2 × 45 minut: około 70 minut kodowania. Pomiary PBKDF2 i wyszukiwanie wszystkich par kolizyjnych są dodatkowe; raport i porządkowanie repozytorium można dokończyć po zajęciach.
+- Trzy zadania; cały kod piszesz samodzielnie w dowolnym języku z użyciem biblioteki kryptograficznej. Kod umieszczasz na GitHubie. Oddajesz tylko jeden raport TXT, PDF albo MD do jednej strony, z linkiem do repozytorium i commitem.
+- Pliki czytaj binarnie. Przy klonowaniu końce wierszy LF zostają zachowane, więc sumy kontrolne się zgadzają.
+
 Pobierz repozytorium przez **Code → Download ZIP** lub sklonuj je. Szczegółowe zasady wykonania i oddania zadań znajdują się w poleceniach B.
