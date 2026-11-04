@@ -27,4 +27,15 @@ Materiały dla studentów do laboratoriów z ochrony danych.
 - Trzy zadania; cały kod piszesz samodzielnie w dowolnym języku z użyciem biblioteki kryptograficznej. Kod umieszczasz na GitHubie. Oddajesz tylko jeden raport TXT, PDF albo MD do jednej strony, z linkiem do repozytorium i commitem.
 - Pliki czytaj binarnie. Przy klonowaniu końce wierszy LF zostają zachowane, więc sumy kontrolne się zgadzają.
 
+## Laboratorium 5 - Bezpieczeństwo serwera WWW
+
+- [A - przygotowanie do zajęć](zajecia/05-bezpieczenstwo-serwera-www/A-przygotowanie.txt)
+- [B - polecenia (PDF)](zajecia/05-bezpieczenstwo-serwera-www/B-polecenia.pdf) · [wersja Markdown](zajecia/05-bezpieczenstwo-serwera-www/B-polecenia.md)
+- [Prezentacja (PDF)](zajecia/05-bezpieczenstwo-serwera-www/Ochrona_danych_Lab_5_Bezpieczenstwo_serwera_WWW.pdf)
+- [Środowisko i dane](zajecia/05-bezpieczenstwo-serwera-www/pliki-dla-studentow/) · [uruchomienie przed zajęciami](zajecia/05-bezpieczenstwo-serwera-www/pliki-dla-studentow/START.md)
+- Trzy zadania po 1 pkt: dostęp do katalogów, logowanie HTTP Basic i uprawnienia CGI. 90 minut, w tym 15 minut na raport i oddanie. Własna konfiguracja i kod w repozytorium GitHub.
+- **Oddajesz do końca zajęć jeden plik raportu w formacie tekstowym, np. TXT, MD lub PDF z tekstem. Nazwa pliku jest dowolna.** Raport do jednej strony, z linkiem do repozytorium i commitem.
+
+- [Przewodnik: cele, wskazówki i punkty kontrolne](zajecia/05-bezpieczenstwo-serwera-www/pliki-dla-studentow/PRZEWODNIK.md)
+
 Pobierz repozytorium przez **Code → Download ZIP** lub sklonuj je. Szczegółowe zasady wykonania i oddania zadań znajdują się w poleceniach B.

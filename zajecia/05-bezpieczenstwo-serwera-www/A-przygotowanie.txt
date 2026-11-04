@@ -1,0 +1,58 @@
+LABORATORIUM 5 - BEZPIECZEŃSTWO SERWERA WWW
+
+ZAKRES DO NAUCZENIA SIĘ
+
+- Żądanie i odpowiedź HTTP, adres URL, nagłówki, kody 200, 401, 403, 404 i 500.
+- Apache HTTP Server 2.4: DocumentRoot, sekcje Directory, pliki konfiguracyjne i logi.
+- Listowanie katalogu a dostęp do pliku o znanej nazwie. Options Indexes i Require.
+- Uwierzytelnianie i autoryzacja. HTTP Basic, AuthType, AuthName, AuthUserFile, Require valid-user.
+- htpasswd: tworzenie bazy użytkowników, bcrypt (-B), znaczenie opcji -c.
+- Baza haseł poza DocumentRoot. Hasło testowe inne niż używane w rzeczywistych usługach.
+- Basic przesyła zakodowane dane logowania; ochronę transmisji zapewnia HTTPS.
+- Uprawnienia systemu plików: właściciel, grupa, pozostali, odczyt i wykonanie.
+- CGI: interpreter w pierwszym wierszu, Content-Type, pusta linia, treść odpowiedzi.
+- Tożsamość procesu: efektywny UID/GID. Użytkownik HTTP nie staje się użytkownikiem systemowym.
+- Różnica między zakazem dostępu przez HTTP a brakiem prawa odczytu przez proces CGI.
+
+PRZED ZAJĘCIAMI
+
+1. Przygotuj Docker z działającym poleceniem docker compose, terminal, edytor i GitHub.
+   Kontenery muszą działać w trybie Linux. W Windows użyj Docker Desktop z WSL 2.
+2. Pobierz katalog pliki-dla-studentow. Otwórz w nim terminal i wykonaj instrukcję START.md.
+3. Zbuduj obraz i sprawdź stronę http://127.0.0.1:8080/ oraz logi. Następnie zatrzymaj kontener.
+   Pobieranie obrazu i instalację narzędzi wykonaj przed zajęciami, poza czasem na zadania.
+4. Przygotuj repozytorium na własną konfigurację, kod CGI i krótki README.
+   Nie umieszczaj w nim bazy haseł. Pakiet zawiera odpowiedni .gitignore.
+5. Przećwicz curl -i, curl -u student oraz wyświetlenie tekstu przez CGI.
+   W Windows używaj curl.exe. Skrypt CGI zapisuj z końcami wierszy LF.
+
+SAMOKONTROLA
+
+- Czy wyłączenie listowania ukrywa plik przed osobą znającą jego URL?
+- Dlaczego baza htpasswd nie powinna być dostępna przez HTTP?
+- Czy poprawne logowanie Basic zmienia UID procesu obsługującego żądanie?
+
+ZASADY
+
+Trzy zadania po 1 pkt. 90 minut (2 x 45), w tym czas na raport i oddanie.
+Reguły dostępu oraz kod CGI piszesz samodzielnie. Kontener zapewnia środowisko.
+Kod CGI możesz napisać w Pythonie 3 lub powłoce sh, dostępnych w kontenerze.
+Dozwolone są materiały ISOD, dokumentacja, własne notatki i wcześniej przygotowany własny kod.
+Podczas zajęć wyłącz czaty i podpowiedzi oparte na LLM. Wyjaśniasz swoją konfigurację i kod.
+Oddajesz jeden plik raportu w formacie tekstowym, np. TXT, MD lub PDF z tekstem.
+Nazwa pliku jest dowolna. Raport należy oddać do końca zajęć.
+
+ŹRÓDŁA
+
+- ISOD: Laboratorium 5 (Bezpieczeństwo serwera usług WWW).
+- Apache 2.4, kontrola dostępu: https://httpd.apache.org/docs/2.4/howto/access.html
+- Uwierzytelnianie: https://httpd.apache.org/docs/2.4/howto/auth.html
+- CGI: https://httpd.apache.org/docs/2.4/howto/cgi.html
+- htpasswd: https://httpd.apache.org/docs/2.4/programs/htpasswd.html
+- Dyrektywy: https://httpd.apache.org/docs/2.4/mod/core.html
+
+POMOC DO SAMODZIELNEJ PRACY
+
+Przeczytaj pliki-dla-studentow/PRZEWODNIK.md. Wykonaj opisany tam test gotowości
+przed zajęciami. Jeśli test nie działa, zgłoś problem prowadzącemu przed laboratorium.
+Na zajęcia przynieś własne notatki i sprawdzony dostęp do repozytorium.
