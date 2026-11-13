@@ -38,4 +38,13 @@ Materiały dla studentów do laboratoriów z ochrony danych.
 
 - [Przewodnik: cele, wskazówki i punkty kontrolne](zajecia/05-bezpieczenstwo-serwera-www/pliki-dla-studentow/PRZEWODNIK.md)
 
+## Laboratorium 6 - Cross-Site Scripting
+
+- [B - polecenia (PDF)](zajecia/06-xss/B-polecenia.pdf) · [wersja Markdown](zajecia/06-xss/B-polecenia.md)
+- [Prezentacja (PDF)](zajecia/06-xss/Ochrona_danych_Lab_6_XSS.pdf)
+- [Środowisko i aplikacja](zajecia/06-xss/pliki-dla-studentow/) · [uruchomienie na zajęciach](zajecia/06-xss/pliki-dla-studentow/START.md)
+- [Przewodnik: cele, wskazówki i punkty kontrolne](zajecia/06-xss/pliki-dla-studentow/PRZEWODNIK.md)
+- Trzy zadania po 1 pkt: XSS odbity, XSS zapisany z przejęciem sesji, naprawa z Content Security Policy. 90 minut, w tym 15 minut na raport i oddanie. Poprawiona aplikacja w repozytorium GitHub.
+- **Oddajesz do końca zajęć jeden plik raportu w formacie tekstowym, np. TXT, MD lub PDF z tekstem. Nazwa pliku jest dowolna.** Raport do jednej strony, z linkiem do repozytorium i commitem.
+
 Pobierz repozytorium przez **Code → Download ZIP** lub sklonuj je. Szczegółowe zasady wykonania i oddania zadań znajdują się w poleceniach B.
