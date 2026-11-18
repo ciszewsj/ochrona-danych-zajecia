@@ -47,4 +47,14 @@ Materiały dla studentów do laboratoriów z ochrony danych.
 - Trzy zadania po 1 pkt: XSS odbity, XSS zapisany z przejęciem sesji, naprawa z Content Security Policy. 90 minut, w tym 15 minut na raport i oddanie. Poprawiona aplikacja w repozytorium GitHub.
 - **Oddajesz do końca zajęć jeden plik raportu w formacie tekstowym, np. TXT, MD lub PDF z tekstem. Nazwa pliku jest dowolna.** Raport do jednej strony, z linkiem do repozytorium i commitem.
 
+## Laboratorium 7 - SQL Injection i Code Injection
+
+- [A - przygotowanie do zajęć](zajecia/07-injection/A-przygotowanie.txt)
+- [B - polecenia (PDF)](zajecia/07-injection/B-polecenia.pdf) · [wersja Markdown](zajecia/07-injection/B-polecenia.md)
+- [Prezentacja (PDF)](zajecia/07-injection/Ochrona_danych_Lab_7_Injection.pdf)
+- [Środowisko i aplikacja](zajecia/07-injection/pliki-dla-studentow/) · [uruchomienie na zajęciach](zajecia/07-injection/pliki-dla-studentow/START.md)
+- [Przewodnik: cele, wskazówki i punkty kontrolne](zajecia/07-injection/pliki-dla-studentow/PRZEWODNIK.md)
+- Trzy zadania po 1 pkt: SQL Injection, zapytania z parametrami i Code Injection w kalkulatorze. 90 minut, w tym 15 minut na raport i oddanie. Poprawiona aplikacja w repozytorium GitHub.
+- **Oddajesz do końca zajęć jeden plik raportu w formacie tekstowym, np. TXT, MD lub PDF z tekstem. Nazwa pliku jest dowolna.** Raport do jednej strony, z linkiem do repozytorium i commitem.
+
 Pobierz repozytorium przez **Code → Download ZIP** lub sklonuj je. Szczegółowe zasady wykonania i oddania zadań znajdują się w poleceniach B.
