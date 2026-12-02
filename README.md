@@ -68,4 +68,14 @@ Materiały dla studentów do laboratoriów z ochrony danych.
 - **Oddajesz do końca zajęć jeden plik raportu w formacie tekstowym, np. TXT, MD lub PDF z tekstem. Nazwa pliku jest dowolna.** Raport do jednej strony, z linkiem do repozytorium i commitem.
 - Pliki czytaj binarnie. Podpisy dotyczą dokładnych bajtów dokumentów.
 
+## Laboratorium 9 - CA, TLS i mTLS
+
+- [A - przygotowanie do zajęć](zajecia/09-ca-tls-mtls/A-przygotowanie.txt)
+- [B - polecenia (PDF)](zajecia/09-ca-tls-mtls/B-polecenia.pdf) · [wersja Markdown](zajecia/09-ca-tls-mtls/B-polecenia.md)
+- [Prezentacja (PDF)](zajecia/09-ca-tls-mtls/Ochrona_danych_Lab_9_CA_TLS_mTLS.pdf)
+- [Środowisko](zajecia/09-ca-tls-mtls/pliki-dla-studentow/) · [uruchomienie na zajęciach](zajecia/09-ca-tls-mtls/pliki-dla-studentow/START.md)
+- [Przewodnik: cele, wskazówki i punkty kontrolne](zajecia/09-ca-tls-mtls/pliki-dla-studentow/PRZEWODNIK.md)
+- Trzy zadania po 1 pkt: lokalny urząd certyfikacji, HTTPS w Apache i wzajemne uwierzytelnienie certyfikatem klienta. 90 minut, w tym 15 minut na raport i oddanie. Konfiguracja i certyfikaty w repozytorium GitHub, bez kluczy prywatnych.
+- **Oddajesz do końca zajęć jeden plik raportu w formacie tekstowym, np. TXT, MD lub PDF z tekstem. Nazwa pliku jest dowolna.** Raport do jednej strony, z linkiem do repozytorium i commitem.
+
 Pobierz repozytorium przez **Code → Download ZIP** lub sklonuj je. Szczegółowe zasady wykonania i oddania zadań znajdują się w poleceniach B.
