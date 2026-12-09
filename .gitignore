@@ -205,3 +205,17 @@
 /zajecia/09-ca-tls-mtls/pliki-dla-studentow/www-mtls/*
 !/zajecia/09-ca-tls-mtls/pliki-dla-studentow/www-mtls/index.html
 !/zajecia/09-ca-tls-mtls/pliki-dla-studentow/PRZEWODNIK.md
+
+# Laboratorium 10: przygotowanie, prezentacja, polecenia i pliki wejsciowe.
+!/zajecia/10-szyfrowanie-rownolegle/
+/zajecia/10-szyfrowanie-rownolegle/*
+!/zajecia/10-szyfrowanie-rownolegle/A-przygotowanie.txt
+!/zajecia/10-szyfrowanie-rownolegle/B-polecenia.md
+!/zajecia/10-szyfrowanie-rownolegle/B-polecenia.pdf
+!/zajecia/10-szyfrowanie-rownolegle/Ochrona_danych_Lab_10_Szyfrowanie_rownolegle.pdf
+!/zajecia/10-szyfrowanie-rownolegle/pliki-dla-studentow/
+/zajecia/10-szyfrowanie-rownolegle/pliki-dla-studentow/*
+!/zajecia/10-szyfrowanie-rownolegle/pliki-dla-studentow/.gitattributes
+!/zajecia/10-szyfrowanie-rownolegle/pliki-dla-studentow/PRZEWODNIK.md
+!/zajecia/10-szyfrowanie-rownolegle/pliki-dla-studentow/cbc.bin
+!/zajecia/10-szyfrowanie-rownolegle/pliki-dla-studentow/dane.bin

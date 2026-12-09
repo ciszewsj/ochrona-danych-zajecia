@@ -78,4 +78,14 @@ Materiały dla studentów do laboratoriów z ochrony danych.
 - Trzy zadania po 1 pkt: lokalny urząd certyfikacji, HTTPS w Apache i wzajemne uwierzytelnienie certyfikatem klienta. 90 minut, w tym 15 minut na raport i oddanie. Konfiguracja i certyfikaty w repozytorium GitHub, bez kluczy prywatnych.
 - **Oddajesz do końca zajęć jeden plik raportu w formacie tekstowym, np. TXT, MD lub PDF z tekstem. Nazwa pliku jest dowolna.** Raport do jednej strony, z linkiem do repozytorium i commitem.
 
+## Laboratorium 10 - Szyfrowanie równoległe
+
+- [A - przygotowanie do zajęć](zajecia/10-szyfrowanie-rownolegle/A-przygotowanie.txt)
+- [B - polecenia (PDF)](zajecia/10-szyfrowanie-rownolegle/B-polecenia.pdf) · [wersja Markdown](zajecia/10-szyfrowanie-rownolegle/B-polecenia.md)
+- [Prezentacja (PDF)](zajecia/10-szyfrowanie-rownolegle/Ochrona_danych_Lab_10_Szyfrowanie_rownolegle.pdf)
+- Pliki wejściowe: [dane.bin](zajecia/10-szyfrowanie-rownolegle/pliki-dla-studentow/dane.bin), [cbc.bin](zajecia/10-szyfrowanie-rownolegle/pliki-dla-studentow/cbc.bin).
+- [Przewodnik: cele, wskazówki i punkty kontrolne](zajecia/10-szyfrowanie-rownolegle/pliki-dla-studentow/PRZEWODNIK.md)
+- Trzy zadania po 1 pkt: ECB równolegle, równoległe deszyfrowanie CBC oraz CTR z pomiarem kosztu równoległości. Dowolny język. 90 minut, w tym 15 minut na raport i oddanie. Kod w repozytorium GitHub.
+- **Oddajesz do końca zajęć jeden plik raportu w formacie tekstowym, np. TXT, MD lub PDF z tekstem. Nazwa pliku jest dowolna.** Raport do jednej strony, z linkiem do repozytorium i commitem.
+
 Pobierz repozytorium przez **Code → Download ZIP** lub sklonuj je. Szczegółowe zasady wykonania i oddania zadań znajdują się w poleceniach B.
